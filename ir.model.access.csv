@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_vendormind_assessment_user,vendormind.assessment user,model_vendormind_assessment,base.group_user,1,1,1,0
+access_vendormind_quote_user,vendormind.quote user,model_vendormind_quote,base.group_user,1,1,1,0
+access_vendormind_event_user,vendormind.risk.event user,model_vendormind_risk_event,base.group_user,1,1,1,0
+access_vendormind_compare_user,vendormind.quote.compare user,model_vendormind_quote_compare,base.group_user,1,1,1,1

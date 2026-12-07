@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><record id="view_vendormind_event_list" model="ir.ui.view"><field name="name">vendormind.risk.event.list</field><field name="model">vendormind.risk.event</field><field name="arch" type="xml"><list><field name="name"/><field name="partner_id"/><field name="event_date"/><field name="severity" widget="badge"/><field name="source"/><field name="resolved"/></list></field></record>
+<record id="action_vendormind_events" model="ir.actions.act_window"><field name="name">Risk Signals</field><field name="res_model">vendormind.risk.event</field><field name="view_mode">list,form</field></record></odoo>

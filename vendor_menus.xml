@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo><menuitem id="menu_vendormind_root" name="VendorMind AI" sequence="65"/>
+<menuitem id="menu_vendormind_assessments" name="Vendor Assessments" parent="menu_vendormind_root" action="action_vendormind_assessments" sequence="10"/>
+<menuitem id="menu_vendormind_quotes" name="Quotation Offers" parent="menu_vendormind_root" action="action_vendormind_quotes" sequence="20"/>
+<menuitem id="menu_vendormind_events" name="Risk Signals" parent="menu_vendormind_root" action="action_vendormind_events" sequence="30"/></odoo>
